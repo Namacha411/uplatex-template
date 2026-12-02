@@ -1,6 +1,9 @@
-\documentclass[uplatex,dvipdfmx,a4paper]{jsarticle}
+\documentclass[uplatex,dvipdfmx,a4paper]{jsreport}
 \usepackage{amsmath}
 \usepackage{graphicx}
+
+% 執筆中の章だけビルドしたいときはコメントを外す（他の章の参照・ページ番号は前回の .aux を使う）
+% \includeonly{chapters/02-method}
 
 \title{upLaTeX 動作確認}
 \author{テスト}
@@ -8,12 +11,9 @@
 
 \begin{document}
 \maketitle
+\tableofcontents
 
-\section{はじめに}
-これは TinyTeX + upLaTeX の動作確認です。髙橋・𠮷野家などの JIS 外文字も確認します。
-
-\begin{equation}
-  E = mc^2
-\end{equation}
+\include{chapters/01-introduction}
+\include{chapters/02-method}
 
 \end{document}

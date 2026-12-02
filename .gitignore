@@ -1,11 +1,1 @@
-*.aux
-*.log
-*.dvi
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.out
-*.toc
-*.bbl
-*.blg
-*.pdf
+/build/

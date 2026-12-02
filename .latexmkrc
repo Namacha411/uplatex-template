@@ -4,3 +4,4 @@ $biber = 'biber --bblencoding=utf8 -u -U --output_safechars %O %S';
 $makeindex = 'upmendex %O -o %D %S';
 $dvipdf = 'dvipdfmx %O -o %D %S';
 $pdf_mode = 3;
+$out_dir = 'build';
