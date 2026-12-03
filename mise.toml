@@ -1,12 +1,11 @@
 [tools]
-# vfox:jdx/vfox-tinytex は Windows 非対応のため、公式リリースの Windows 用 zip を直接使う
 "github:rstudio/tinytex-releases" = { version = "2026.11", asset_pattern = "TinyTeX-v*.zip", bin_path = "TinyTeX/bin/windows" }
 
 [tasks.setup]
 description = "upLaTeX と日本語フォント・CMap を TinyTeX に追加"
 run = [
   "tlmgr update --self",
-  "tlmgr install uplatex uptex platex jsclasses haranoaji ptex-fontmaps japanese-otf adobemapping",
+  "tlmgr install uplatex uptex platex jsclasses haranoaji ptex-fontmaps japanese-otf adobemapping pbibtex-base",
 ]
 
 [tasks.build]

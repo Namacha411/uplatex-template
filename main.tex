@@ -1,6 +1,8 @@
 \documentclass[uplatex,dvipdfmx,a4paper]{jsreport}
 \usepackage{amsmath}
 \usepackage{graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\graphicspath{{figures/}}
 
 % 執筆中の章だけビルドしたいときはコメントを外す（他の章の参照・ページ番号は前回の .aux を使う）
 % \includeonly{chapters/02-method}
@@ -15,5 +17,8 @@
 
 \include{chapters/01-introduction}
 \include{chapters/02-method}
+
+\bibliographystyle{junsrt}
+\bibliography{refs}
 
 \end{document}
