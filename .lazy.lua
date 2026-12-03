@@ -10,6 +10,8 @@ return {
       vim.g.vimtex_compiler_latexmk = { out_dir = "build" }
       -- \alpha → α のような conceal（数式の簡易表示）を無効化
       vim.g.vimtex_syntax_conceal_disable = 1
+      -- `a → \alpha のような insert mode マッピングを無効化（補完は texlab に任せる）
+      vim.g.vimtex_imaps_enabled = 0
 
       if vim.uv.fs_stat(sumatra) then
         vim.g.vimtex_view_general_viewer = sumatra
